@@ -1,1 +1,1 @@
-Page moved to http://adv-r.had.co.nz/Documenting-Functions.html
+Page moved to http://adv-r.had.co.nz/Documenting-functions.html
