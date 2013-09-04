@@ -1,1 +1,1 @@
-Page moved to http://adv-r.had.co.nz/Funtionals.html
+Page moved to http://adv-r.had.co.nz/Functionals.html
