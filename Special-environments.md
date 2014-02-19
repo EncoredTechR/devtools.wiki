@@ -1,1 +1,1 @@
-Page moved to http://adv-r.had.co.nz/Special-environments.html
+Page moved to http://adv-r.had.co.nz/Environments.html
