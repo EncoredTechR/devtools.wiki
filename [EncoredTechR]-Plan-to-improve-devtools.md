@@ -1,6 +1,6 @@
 ## [New features]
 
-### 1. Github Repository에 Release 생성하기 [구현 된 feature]
+### 1. Github Repository에 Release 생성하기 (구현 된 feature)
   - Github의 API를 활용하는 방법을 학습할 수 있었음
     - [Github API 활용을 위한 R 패키지 - rgithub](https://github.com/cscheid/rgithub)
   - `devtools` 내에 `github_GET`, `github_POST` 함수가 구현되어 있다.
