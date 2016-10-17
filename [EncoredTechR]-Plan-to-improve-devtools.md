@@ -15,7 +15,7 @@
 
 ### 2. Github Repository에서 R package의 version 가져오기
   - `devtool`s의 `remote_package_name.github_remote` 함수를 참고해서 구현할 것
-  - `base`의 `packages version` 함수 참고
+  - `base`의 `package_version` 함수 참고
     - 버전에 대한 string 들을 서로 비교 가능하게해줌
 
 
