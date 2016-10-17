@@ -7,6 +7,7 @@
     - 이 함수들을 활용해서 Github API를 호출하는 새로운 R 함수들을 만들 수 있음
   - [Github API 문서](https://developer.github.com/v3/repos/contents/#get-contents)
   - Task 해결을 위해 구현한 함수
+    - [`gist`에 업로드 함](https://gist.github.com/dy-kim/869c5d863860b4fef82258b6509767e9)
     - `github.R` 파일 내에 구현
     - `github_create_release(owner, repo, tag_name, target_commitish = "master”, release_name, text = NULL, auth_token)`
     - `github_get_latest_release(owner, repo)`
@@ -31,4 +32,3 @@
 ### 1. `install_github` 함수의 문제 파악하기
   - devtools에 대한 이해가 조금 더 높아진듯
   - 버그의 실체를 알아내고 근본적인 해결에 좀 더 다가갈 수 있을듯
-
